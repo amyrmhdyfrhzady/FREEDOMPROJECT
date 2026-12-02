@@ -772,9 +772,9 @@ Every contribution helps the project grow.
 
 # 📜 License
 
-This project is released under the **MIT License**.
+The original source code maintained in `scripts/`, `.github/workflows/`, and `tests/` is released under the **MIT License**. See the `LICENSE` file.
 
-See the `LICENSE` file for more information.
+The MIT License does not cover third-party materials, subscription sources or configurations in `configs/`, generated subscription data in `output/` or `subscribe.txt`, or third-party assets and trademarks. Those materials remain subject to their respective owners' rights and terms.
 
 ---
 
