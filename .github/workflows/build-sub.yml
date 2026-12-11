@@ -113,6 +113,12 @@ jobs:
             git commit -m "Auto update subscription $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
           fi
 
+          # The optional source URL was added before generation so this run
+          # could download it. Re-apply it after rebasing onto the latest list.
+          if [ -n "$SOURCE_URL" ]; then
+            git restore --source=HEAD -- configs/external-sources.list
+          fi
+
           # Retry from the latest remote tip. Never force-push.
           for attempt in 1 2 3; do
             git fetch origin main
