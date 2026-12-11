@@ -97,30 +97,53 @@ jobs:
         run: bash scripts/publish.sh
 
       - name: Commit and push
+        env:
+          SOURCE_URL: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.source_url || '' }}
         run: |
+          set -e
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add -f subscribe.txt output stats.json .timestamp configs/external-sources.list
+
+          # Generated outputs are rebuilt by this run, so resolve output-only
+          # conflicts in favor of this freshly generated snapshot.
+          git add -f subscribe.txt output stats.json .timestamp
           if git diff --cached --quiet; then
-            echo "No changes to commit"
+            echo "No generated output changes"
           else
             git commit -m "Auto update subscription $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
-
-            # Rebase generated changes onto the latest main before publishing.
-            # Retry if another writer updates main between fetch and push.
-            for attempt in 1 2 3; do
-              git fetch origin main
-              git rebase origin/main
-
-              if git push origin HEAD:main; then
-                exit 0
-              fi
-
-              if [ "$attempt" -eq 3 ]; then
-                echo "Push failed after 3 attempts"
-                exit 1
-              fi
-
-              echo "Remote changed during push; retrying ($attempt/3)"
-            done
           fi
+
+          # Retry from the latest remote tip. Never force-push.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase -X theirs origin/main
+
+            # Preserve an optional manually supplied source URL on top of
+            # the latest remote source list, rather than resolving it by
+            # overwriting concurrent edits.
+            if [ -n "$SOURCE_URL" ]; then
+              python - <<'PY'
+          import os, pathlib
+          value = os.environ["SOURCE_URL"].strip()
+          path = pathlib.Path("configs/external-sources.list")
+          lines = path.read_text(encoding="utf-8-sig").splitlines() if path.exists() else []
+          if value not in [line.strip() for line in lines]:
+              lines.append(value)
+              path.write_text("\\n".join(lines).rstrip() + "\\n", encoding="utf-8")
+          PY
+              git add configs/external-sources.list
+              if ! git diff --cached --quiet; then
+                git commit -m "Add subscription source"
+              fi
+            fi
+
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            if [ "$attempt" -eq 3 ]; then
+              echo "Push failed after 3 attempts"
+              exit 1
+            fi
+            echo "Remote changed during push; retrying ($attempt/3)"
+          done
