@@ -29,7 +29,7 @@ env:
   MAX_EXTERNAL: 500
   MAX_PER_PROTOCOL: 100
   VALIDATION_WORKERS: 64
-  VALIDATION_TIMEOUT: 7
+  VALIDATION_TIMEOUT: 5
   HISTORY_LIMIT: 2
   REMOVE_ZERO_HEALTH_SOURCES: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.remove_zero_health_sources == 'true' }}
   XRAY_VERSION: latest
