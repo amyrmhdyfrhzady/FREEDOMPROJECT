@@ -1,26 +1,26 @@
 {
   "project": "Freedom",
-  "last_updated": "2026-12-24T02:44:42.661469+00:00",
+  "last_updated": "2026-12-24T03:40:58.159246+00:00",
   "current": {
     "sources": {
       "total": 36,
       "successful": 36,
       "failed": 0,
-      "zero_healthy": 25
+      "zero_healthy": 26
     },
     "configs": {
-      "discovered": 140893,
-      "unique": 92876,
-      "tested": 92818,
-      "healthy": 462,
-      "unhealthy": 92356,
-      "unsupported": 58,
+      "discovered": 141186,
+      "unique": 93184,
+      "tested": 93129,
+      "healthy": 502,
+      "unhealthy": 92627,
+      "unsupported": 55,
       "unknown": 0,
-      "health_percentage": 0.5,
-      "tested_success_percentage": 0.5
+      "health_percentage": 0.54,
+      "tested_success_percentage": 0.54
     },
     "published": {
-      "main": 462,
+      "main": 500,
       "main_limit": 500,
       "per_protocol_limit": 100,
       "by_protocol": {
@@ -44,7 +44,7 @@
         "score": 0.0,
         "average_latency_ms": null,
         "average_response_ms": null,
-        "rank": 12,
+        "rank": 11,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/BlueKnightNet/blueknight_net-sub-link/refs/heads/blue-knight-net/BlueKnight.txt",
         "download_bytes": 556390
@@ -58,38 +58,38 @@
         "score": 0.0,
         "average_latency_ms": null,
         "average_response_ms": null,
-        "rank": 13,
+        "rank": 12,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt",
-        "download_bytes": 8816
+        "download_bytes": 10880
       },
       "external_0003.txt": {
         "configs": 30,
-        "healthy": 1,
-        "unhealthy": 29,
+        "healthy": 0,
+        "unhealthy": 30,
         "unsupported": 0,
         "unknown": 0,
-        "score": 3.33,
-        "average_latency_ms": 817.0,
-        "average_response_ms": 817.0,
-        "rank": 1,
+        "score": 0.0,
+        "average_latency_ms": null,
+        "average_response_ms": null,
+        "rank": 13,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
-        "download_bytes": 8604
+        "download_bytes": 9472
       },
       "external_0004.txt": {
-        "configs": 482,
+        "configs": 481,
         "healthy": 2,
-        "unhealthy": 480,
+        "unhealthy": 479,
         "unsupported": 0,
         "unknown": 0,
-        "score": 0.41,
-        "average_latency_ms": 999.0,
-        "average_response_ms": 999.0,
-        "rank": 9,
+        "score": 0.42,
+        "average_latency_ms": 925.0,
+        "average_response_ms": 925.0,
+        "rank": 8,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
-        "download_bytes": 83619
+        "download_bytes": 82875
       },
       "external_0005.txt": {
         "configs": 500,
@@ -103,7 +103,7 @@
         "rank": 14,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub2.txt",
-        "download_bytes": 57801
+        "download_bytes": 57848
       },
       "external_0006.txt": {
         "configs": 499,
@@ -117,7 +117,7 @@
         "rank": 15,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub3.txt",
-        "download_bytes": 57098
+        "download_bytes": 57085
       },
       "external_0007.txt": {
         "configs": 500,
@@ -131,7 +131,7 @@
         "rank": 16,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub4.txt",
-        "download_bytes": 64036
+        "download_bytes": 64038
       },
       "external_0008.txt": {
         "configs": 616,
@@ -154,36 +154,36 @@
         "unsupported": 0,
         "unknown": 0,
         "score": 2.89,
-        "average_latency_ms": 727.78,
-        "average_response_ms": 727.92,
+        "average_latency_ms": 808.55,
+        "average_response_ms": 808.64,
         "rank": 3,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/clashmeta.txt",
         "download_bytes": 828971
       },
       "external_0010.txt": {
-        "configs": 17013,
-        "healthy": 269,
-        "unhealthy": 16696,
-        "unsupported": 48,
+        "configs": 17307,
+        "healthy": 308,
+        "unhealthy": 16954,
+        "unsupported": 45,
         "unknown": 0,
-        "score": 1.59,
-        "average_latency_ms": 776.17,
-        "average_response_ms": 776.2,
+        "score": 1.78,
+        "average_latency_ms": 798.82,
+        "average_response_ms": 798.9,
         "rank": 6,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/mheidari98/.proxy/main/all",
-        "download_bytes": 6238580
+        "download_bytes": 6320576
       },
       "external_0011.txt": {
         "configs": 273,
-        "healthy": 6,
-        "unhealthy": 267,
+        "healthy": 7,
+        "unhealthy": 266,
         "unsupported": 0,
         "unknown": 0,
-        "score": 2.2,
-        "average_latency_ms": 1085.83,
-        "average_response_ms": 1085.83,
+        "score": 2.56,
+        "average_latency_ms": 1450.57,
+        "average_response_ms": 1450.57,
         "rank": 4,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
@@ -266,9 +266,9 @@
         "unsupported": 0,
         "unknown": 0,
         "score": 0.74,
-        "average_latency_ms": 823.83,
-        "average_response_ms": 823.83,
-        "rank": 8,
+        "average_latency_ms": 668.83,
+        "average_response_ms": 669.0,
+        "rank": 7,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt",
         "download_bytes": 299424
@@ -331,13 +331,13 @@
       },
       "external_0022.txt": {
         "configs": 5606,
-        "healthy": 166,
-        "unhealthy": 5438,
+        "healthy": 183,
+        "unhealthy": 5421,
         "unsupported": 2,
         "unknown": 0,
-        "score": 2.96,
-        "average_latency_ms": 781.49,
-        "average_response_ms": 781.53,
+        "score": 3.27,
+        "average_latency_ms": 803.55,
+        "average_response_ms": 803.61,
         "rank": 2,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt",
@@ -350,9 +350,9 @@
         "unsupported": 8,
         "unknown": 0,
         "score": 0.09,
-        "average_latency_ms": 738.22,
-        "average_response_ms": 738.33,
-        "rank": 11,
+        "average_latency_ms": 601.22,
+        "average_response_ms": 601.22,
+        "rank": 10,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt",
         "download_bytes": 2267737
@@ -373,13 +373,13 @@
       },
       "external_0025.txt": {
         "configs": 351,
-        "healthy": 6,
-        "unhealthy": 345,
+        "healthy": 7,
+        "unhealthy": 344,
         "unsupported": 0,
         "unknown": 0,
-        "score": 1.71,
-        "average_latency_ms": 1082.83,
-        "average_response_ms": 1082.83,
+        "score": 1.99,
+        "average_latency_ms": 1492.0,
+        "average_response_ms": 1492.0,
         "rank": 5,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt",
@@ -387,14 +387,14 @@
       },
       "external_0026.txt": {
         "configs": 18738,
-        "healthy": 33,
-        "unhealthy": 18705,
+        "healthy": 34,
+        "unhealthy": 18704,
         "unsupported": 0,
         "unknown": 0,
         "score": 0.18,
-        "average_latency_ms": 886.27,
-        "average_response_ms": 886.48,
-        "rank": 10,
+        "average_latency_ms": 946.85,
+        "average_response_ms": 946.94,
+        "rank": 9,
         "download_status": "success",
         "url": "https://github.com/LalatinaHub/Mineral/raw/refs/heads/master/result/nodes",
         "download_bytes": 4399082
@@ -415,14 +415,14 @@
       },
       "external_0028.txt": {
         "configs": 183,
-        "healthy": 2,
-        "unhealthy": 181,
+        "healthy": 6,
+        "unhealthy": 177,
         "unsupported": 0,
         "unknown": 0,
-        "score": 1.09,
-        "average_latency_ms": 4247.0,
-        "average_response_ms": 4247.5,
-        "rank": 7,
+        "score": 3.28,
+        "average_latency_ms": 1964.5,
+        "average_response_ms": 1964.83,
+        "rank": 1,
         "download_status": "success",
         "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt",
         "download_bytes": 77216
@@ -542,19 +542,19 @@
     "ranked_sources": [
       {
         "rank": 1,
-        "source": "external_0003.txt",
-        "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
-        "score": 3.33,
-        "healthy": 1,
-        "average_latency_ms": 817.0
+        "source": "external_0028.txt",
+        "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt",
+        "score": 3.28,
+        "healthy": 6,
+        "average_latency_ms": 1964.5
       },
       {
         "rank": 2,
         "source": "external_0022.txt",
         "url": "https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt",
-        "score": 2.96,
-        "healthy": 166,
-        "average_latency_ms": 781.49
+        "score": 3.27,
+        "healthy": 183,
+        "average_latency_ms": 803.55
       },
       {
         "rank": 3,
@@ -562,74 +562,66 @@
         "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/clashmeta.txt",
         "score": 2.89,
         "healthy": 92,
-        "average_latency_ms": 727.78
+        "average_latency_ms": 808.55
       },
       {
         "rank": 4,
         "source": "external_0011.txt",
         "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
-        "score": 2.2,
-        "healthy": 6,
-        "average_latency_ms": 1085.83
+        "score": 2.56,
+        "healthy": 7,
+        "average_latency_ms": 1450.57
       },
       {
         "rank": 5,
         "source": "external_0025.txt",
         "url": "https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt",
-        "score": 1.71,
-        "healthy": 6,
-        "average_latency_ms": 1082.83
+        "score": 1.99,
+        "healthy": 7,
+        "average_latency_ms": 1492.0
       },
       {
         "rank": 6,
         "source": "external_0010.txt",
         "url": "https://raw.githubusercontent.com/mheidari98/.proxy/main/all",
-        "score": 1.59,
-        "healthy": 269,
-        "average_latency_ms": 776.17
+        "score": 1.78,
+        "healthy": 308,
+        "average_latency_ms": 798.82
       },
       {
         "rank": 7,
-        "source": "external_0028.txt",
-        "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt",
-        "score": 1.09,
-        "healthy": 2,
-        "average_latency_ms": 4247.0
-      },
-      {
-        "rank": 8,
         "source": "external_0017.txt",
         "url": "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt",
         "score": 0.74,
         "healthy": 6,
-        "average_latency_ms": 823.83
+        "average_latency_ms": 668.83
+      },
+      {
+        "rank": 8,
+        "source": "external_0004.txt",
+        "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
+        "score": 0.42,
+        "healthy": 2,
+        "average_latency_ms": 925.0
       },
       {
         "rank": 9,
-        "source": "external_0004.txt",
-        "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
-        "score": 0.41,
-        "healthy": 2,
-        "average_latency_ms": 999.0
-      },
-      {
-        "rank": 10,
         "source": "external_0026.txt",
         "url": "https://github.com/LalatinaHub/Mineral/raw/refs/heads/master/result/nodes",
         "score": 0.18,
-        "healthy": 33,
-        "average_latency_ms": 886.27
+        "healthy": 34,
+        "average_latency_ms": 946.85
       },
       {
-        "rank": 11,
+        "rank": 10,
         "source": "external_0023.txt",
         "url": "https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt",
         "score": 0.09,
         "healthy": 9,
-        "average_latency_ms": 738.22
+        "average_latency_ms": 601.22
       },
       {
-        "rank": 12,
+        "rank": 11,
         "source": "external_0001.txt",
         "url": "https://raw.githubusercontent.com/BlueKnightNet/blueknight_net-sub-link/refs/heads/blue-knight-net/BlueKnight.txt",
         "score": 0.0,
@@ -637,9 +629,17 @@
         "average_latency_ms": null
       },
       {
-        "rank": 13,
+        "rank": 12,
         "source": "external_0002.txt",
         "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt",
+        "score": 0.0,
+        "healthy": 0,
+        "average_latency_ms": null
+      },
+      {
+        "rank": 13,
+        "source": "external_0003.txt",
+        "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
         "score": 0.0,
         "healthy": 0,
         "average_latency_ms": null
@@ -845,6 +845,13 @@
         "healthy": 0
       },
       {
+        "source": "external_0003.txt",
+        "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
+        "download_status": "success",
+        "configs": 30,
+        "healthy": 0
+      },
+      {
         "source": "external_0005.txt",
         "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub2.txt",
         "download_status": "success",
@@ -1009,16 +1016,6 @@
   },
   "history": [
     {
-      "date": "2026-12-24T01:41:56.524349+00:00",
-      "discovered": 140893,
-      "unique": 94240,
-      "healthy": 585,
-      "unhealthy": 93597,
-      "unsupported": 58,
-      "unknown": 0,
-      "published": 500
-    },
-    {
       "date": "2026-12-24T02:44:42.661434+00:00",
       "discovered": 140893,
       "unique": 92876,
@@ -1027,6 +1024,16 @@
       "unsupported": 58,
       "unknown": 0,
       "published": 462
+    },
+    {
+      "date": "2026-12-24T03:40:58.159208+00:00",
+      "discovered": 141186,
+      "unique": 93184,
+      "healthy": 502,
+      "unhealthy": 92627,
+      "unsupported": 55,
+      "unknown": 0,
+      "published": 500
     }
   ]
 }
