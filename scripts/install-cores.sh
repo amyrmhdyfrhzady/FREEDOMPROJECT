@@ -9,6 +9,8 @@ download_release_asset() {
   output="$4"
 
   release_json=$(curl -fsSL --retry 3 --connect-timeout 20 --max-time 60 \
+    -H "Authorization: Bearer ${GH_TOKEN}" \
+    -H "Accept: application/vnd.github+json" \
     "https://api.github.com/repos/${repo}/releases/tags/${tag}")
   asset_id=$(jq -er --arg name "$asset_name" \
     '.assets[] | select(.name == $name) | .id' <<< "$release_json") || {
@@ -19,6 +21,7 @@ download_release_asset() {
   # Use the GitHub REST asset endpoint instead of browser_download_url.
   # This avoids failures on GitHub's /releases/download redirect path.
   curl -fL --retry 3 --retry-all-errors --connect-timeout 20 --max-time 180 \
+    -H "Authorization: Bearer ${GH_TOKEN}" \
     -H "Accept: application/octet-stream" \
     "https://api.github.com/repos/${repo}/releases/assets/${asset_id}" \
     -o "$output"
@@ -29,6 +32,8 @@ install_xray() {
   version="${XRAY_VERSION:-latest}"
   if [ "$version" = latest ]; then
     version=$(curl -fsSL --retry 3 --connect-timeout 20 --max-time 60 \
+      -H "Authorization: Bearer ${GH_TOKEN}" \
+      -H "Accept: application/vnd.github+json" \
       https://api.github.com/repos/XTLS/Xray-core/releases/latest | jq -er '.tag_name')
   fi
   archive="$RUNNER_TEMP/freedom-cores/xray.zip"
@@ -43,6 +48,8 @@ install_singbox() {
   version="${SING_BOX_VERSION:-latest}"
   if [ "$version" = latest ]; then
     tag=$(curl -fsSL --retry 3 --connect-timeout 20 --max-time 60 \
+      -H "Authorization: Bearer ${GH_TOKEN}" \
+      -H "Accept: application/vnd.github+json" \
       https://api.github.com/repos/SagerNet/sing-box/releases/latest | jq -er '.tag_name')
   else
     tag="$version"
